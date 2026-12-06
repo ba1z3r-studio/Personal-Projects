@@ -16,12 +16,17 @@ Four applied machine learning, natural language processing, and empirical perfor
 
 ## 1. Citation Converter (APA-to-IMRAD System)
 
-- **Stack:** Python, Flask, Regex, Custom ML/NLP Training Pipeline, CSV Dataset Tooling
+- **Stack:** Python, PyTorch, Hugging Face Transformers (`t5-small`), Flask, Regex, CSV Dataset Tooling
 - **Problem Solved:** Converting and standardizing structured references and manuscript sections between citation styles manually is slow and error-prone.
 - **What Was Built:**
   - Data cleaning and mapping scripts (`Cleaner.py`, `dataclean.py`, `citation_reference_mapping.csv`) to normalize raw citation datasets before model training.
-  - Hybrid regex and custom ML/NLP style-conversion pipeline trained on curated citation corpora.
+  - Custom PyTorch `T5-small` sequence-to-sequence citation conversion pipeline trained in Google Colab (`10` epochs) with automated token-level evaluation (**Token F1: `0.829`**, Normalized Accuracy: `0.350`, Exact Match: `0.300`) plus encoding-safe BLEU and ROUGE-L evaluation hooks.
   - Flask web interface (`citation_app` / `citation_converter_project`) supporting document upload, automated style detection, and formatted output generation.
+
+<p align="center">
+  <img src="../assets/citation-t5-training-curves.png" alt="T5 Citation Converter Training and Validation Loss and Accuracy Curves" width="90%"><br>
+  <sub>Colab training run: T5-small Training vs. Validation Loss and Training Accuracy across epochs (0.829 Token F1).</sub>
+</p>
 
 ---
 

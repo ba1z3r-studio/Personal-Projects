@@ -44,7 +44,7 @@ Every entry below documents real software or hardware built from scratch. Source
           <img src="assets/animalvision-dashboard.png" alt="AnimalVision Real-Time AI Classifier Dashboard" width="100%">
         </a><br><br>
         <img alt="TensorFlow & Keras" src="https://img.shields.io/badge/TensorFlow%2FKeras-MobileNetV2%20Fine--Tuned-EA580C?style=flat-square">
-        <img alt="Flask + OpenCV" src="https://img.shields.io/badge/Web-Flask%20%2B%20OpenCV%20%2B%20Chart.js-0A0A0A?style=flat-square">
+        <img alt="94.86% Val Accuracy" src="https://img.shields.io/badge/Val%20Accuracy-94.86%25%20(5%2C230%20Imgs)-15803D?style=flat-square">
       </td>
       <td align="center">
         <br>
